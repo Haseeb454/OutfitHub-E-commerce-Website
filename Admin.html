@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard - OutfitHub</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body style="background-color: #960836;">
+
+  <!-- Top Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light shadow">
+  <div class="container">
+    <a class="navbar-brand "href="#"><h2 class="logo"> <i>OutfitHub</i>  </h2></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon "></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 ">
+        <li class="nav-item ">
+          <a class="nav-link active text-light" href="/index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-light" href="/ProductsDetail.html">Products Detail </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-light" href="/Products.html">Shop </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-light" href="/Cart.html" >Cart</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-light" href="/Contact.html" >Contact Us</a>
+        </li>
+        
+      </ul>
+      <div class="d-flex">
+        <a href="/Index.html"><button type="button" class="btn btn-outline-light login">Log out</button> </a>
+         
+      </div>
+    </div>
+  </div>
+</nav>
+
+  <div class="container-fluid">
+    <div class="row">
+
+      <!-- Sidebar -->
+      <div class="col-md-3 col-lg-2 d-md-block bg-dark sidebar collapse">
+        <div class="position-sticky pt-3">
+          <ul class="nav flex-column text-center text-md-start">
+            <li class="nav-item">
+              <a class="nav-link text-light active" href="#">Dashboard</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#">Orders</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#">Users</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#">Settings</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Main Content -->
+      <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 py-4">
+
+        <!-- Page Title -->
+        <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center mb-4">
+          <h2 class="fw-bold text-light">Dashboard</h2>
+          <button class="btn btn-light">Add New Product</button>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="row g-4 mb-4">
+          <div class="col-md-3">
+            <div class="card shadow-sm text-center">
+              <div class="card-body">
+                <h6 class="text-muted">Total Products</h6>
+                <h3 class="fw-bold">120</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card shadow-sm text-center">
+              <div class="card-body">
+                <h6 class="text-muted">Total Orders</h6>
+                <h3 class="fw-bold">450</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card shadow-sm text-center">
+              <div class="card-body">
+                <h6 class="text-muted">Total Users</h6>
+                <h3 class="fw-bold">980</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card shadow-sm text-center">
+              <div class="card-body">
+                <h6 class="text-muted">Revenue</h6>
+                <h3 class="fw-bold">Rs. 1,250,000</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Orders Table -->
+        <div class="card shadow-sm mb-4">
+          <div class="card-body">
+            <h5 class="fw-bold mb-3">Recent Orders</h5>
+            <div class="table-responsive">
+              <table class="table table-hover align-middle">
+                <thead class="table-light">
+                  <tr>
+                    <th>#</th>
+                    <th>Customer</th>
+                    <th>Product</th>
+                    <th>Status</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>101</td>
+                    <td>Ali Khan</td>
+                    <td>Black T-Shirt</td>
+                    <td><span class="badge bg-warning">Pending</span></td>
+                    <td>Rs. 1,999</td>
+                    <td><button class="btn btn-sm btn-outline-dark">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>102</td>
+                    <td>Ahmed Raza</td>
+                    <td>Blue Jeans</td>
+                    <td><span class="badge bg-success">Delivered</span></td>
+                    <td>Rs. 3,299</td>
+                    <td><button class="btn btn-sm btn-outline-dark">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>103</td>
+                    <td>Sara Malik</td>
+                    <td>Winter Jacket</td>
+                    <td><span class="badge bg-danger">Cancelled</span></td>
+                    <td>Rs. 4,999</td>
+                    <td><button class="btn btn-sm btn-outline-dark">View</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Products Management Table -->
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="fw-bold mb-3">Manage Products</h5>
+            <div class="table-responsive">
+              <table class="table table-hover align-middle">
+                <thead class="table-light">
+                  <tr>
+                    <th>#</th>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>Black T-Shirt</td>
+                    <td>Men</td>
+                    <td>Rs. 1,999</td>
+                    <td>50</td>
+                    <td>
+                      <button class="btn btn-sm btn-outline-primary">Edit</button>
+                      <button class="btn btn-sm btn-outline-danger">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>Blue Jeans</td>
+                    <td>Men</td>
+                    <td>Rs. 3,299</td>
+                    <td>30</td>
+                    <td>
+                      <button class="btn btn-sm btn-outline-primary">Edit</button>
+                      <button class="btn btn-sm btn-outline-danger">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>Winter Jacket</td>
+                    <td>Women</td>
+                    <td>Rs. 4,999</td>
+                    <td>20</td>
+                    <td>
+                      <button class="btn btn-sm btn-outline-primary">Edit</button>
+                      <button class="btn btn-sm btn-outline-danger">Delete</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+a.nav-link.active {
+    font-size: 19px;
+    font-family: unset;
+    margin: 10px;
+   
+}
+a.nav-link.active:hover{
+   text-decoration: underline;
+}
+nav{
+  font-style: italic;
+}
+.hero-section{
+    height: 100vh;
+    background-image: url(./Assets/bg.png);
+    background-position: center;
+    background-size: cover;
+}
+i {
+    font-family: fantasy;
+    font-size: 40px;
+    margin-top: 10px;
+    color: #E6E6FA;
+}
+button.btn.btn-outline-light.login {
+    margin-right: 7px;
+    border-radius: 50px;
+}
+button.btn.btn-outline-light.signup {
+    margin-right: 7px;
+    border-radius: 50px;
+}
+.hero-text{
+    margin-top: 90px;
+
+}
+h1.title {
+    font-size: 61px;
+    font-family: fantasy;
+    color: #fefedf;
+}
+p.subtitle {
+    font-family: sans-serif;
+}
+button.btn.btn-outline-light.collection {
+    border-radius: 50px;
+    padding: 13px;
+   
+}
+.about-section{
+    background-color: #960836;
+    height: 100vh;
+}
+h1.text-center.mt-5.text-light {
+    font-size: 50px;
+    font-family: unset;
+}
+input.form-control {
+    border-radius: 30px;
+}
+button.btn.btn-outline-light.w-50 {
+    border-radius: 30px;
+   position: relative;
+   left: 75px;
+}
